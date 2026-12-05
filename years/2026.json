@@ -1,0 +1,44 @@
+[
+  {
+    "brand": "Anker",
+    "title": "Zolo Powerbank",
+    "url": "https://www.amazon.de/-/en/Anker-Powerbank-Integrated-Upgrade-Compatible/dp/B0DSZKKJTK",
+    "details": "20.000 mAh 45W",
+    "price": "266,83 kr."
+  },
+  {
+    "brand": "LEGO",
+    "title": "Botanicals",
+    "url": "https://www.proshop.dk/LEGO/LEGO-Botanicals-10281-Bonsaitrae/2915935",
+    "details": "Bonsai Tree",
+    "price": "302 kr."
+  },
+  {
+    "brand": "WMF",
+    "title": "Profi Stegepande",
+    "url": "https://www.imerco.dk/wmf-profi-stegepande-oe-28-cm-cromargan-rustfrit-staal?id=100430223",
+    "details": "28 cm",
+    "price": "329,95 kr."
+  },
+  {
+    "brand": "Nudie Jeans",
+    "title": "Roger",
+    "url": "https://www.nudiejeans.com/product/roger-slub-offwhite",
+    "details": "Off-White (Medium)",
+    "price": "375 kr."
+  },
+  {
+    "brand": "Rockstar Games",
+    "title": "Grand Theft Auto VI",
+    "url": "https://www.elgiganten.dk/product/gaming/spil/gta-6-grand-theft-auto-vi-ps5/1119038",
+    "details": "Playstation 5",
+    "price": "599 kr."
+  },
+  {
+    "brand": "Extra Yatchs",
+    "title": "X145 Global",
+    "url": "https://www.jamesedition.com/yachts/extra/x145-global/extra-x145-global-17885235",
+    "details": "44m",
+    "price": "253.345.423 kr."
+  }
+]
